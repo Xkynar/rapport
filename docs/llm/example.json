@@ -1,0 +1,75 @@
+{
+  "format": "rapport/1",
+  "me": "Tomás Silva",
+  "units": [
+    {
+      "name": "Acme",
+      "kind": "company",
+      "short_name": "",
+      "description": "Online retailer",
+      "location": "Lisbon",
+      "link": "https://acme.example",
+      "color": "",
+      "notes": "",
+      "units": [
+        {
+          "name": "Engineering",
+          "kind": "department",
+          "units": [
+            { "name": "Payments", "kind": "team", "short_name": "PAY", "description": "Checkout and card payments" },
+            { "name": "Platform", "kind": "team", "description": "Kubernetes, CI and developer tooling" }
+          ]
+        },
+        { "name": "Data", "kind": "department" }
+      ]
+    },
+    {
+      "name": "Northwind Consulting",
+      "kind": "company",
+      "short_name": "NWC",
+      "units": [{ "name": "Cloud practice", "kind": "team" }]
+    }
+  ],
+  "projects": [
+    { "name": "Checkout", "ongoing": true, "description": "The new one-page checkout", "teams": ["Acme / Engineering / Payments"] },
+    { "name": "Atlas migration", "description": "", "teams": ["Acme / Engineering / Platform", "Acme / Engineering / Payments"] }
+  ],
+  "people": [
+    {
+      "name": "Tomás Silva",
+      "email": "tomas@acme.example",
+      "units": [{ "unit": "Acme / Engineering", "type": "employee", "role": "Engineering manager", "since": "2022-01" }]
+    },
+    {
+      "name": "Ana Ribeiro",
+      "email": "ana@acme.example",
+      "location": "Porto",
+      "notes": "Knows the payment providers inside out.\n\n- Training for the Porto marathon",
+      "units": [
+        { "unit": "Acme / Engineering / Payments", "type": "employee", "role": "Tech lead", "since": "2021-03" },
+        { "unit": "Acme / Engineering / Platform", "type": "employee", "role": "Backend engineer", "since": "2019-06", "until": "2021-03" }
+      ],
+      "projects": [{ "project": "Checkout", "role": "Tech lead", "since": "2025-09" }],
+      "skills": [
+        { "topic": "Payments APIs", "level": 2, "note": "Built the Stripe integration" },
+        { "topic": "Kubernetes", "level": 1 }
+      ],
+      "log": [{ "date": "2026-11-20", "kind": "1:1", "summary": "Talked about the checkout rollout" }],
+      "interests": ["Cycling", "Jazz"],
+      "family": [{ "name": "Mia", "relation": "daughter", "birth_year": 2019, "birthday": "06-14" }],
+      "dates": [{ "label": "Birthday", "date": "1988-03-02", "yearly": true }]
+    },
+    {
+      "name": "Rui Costa",
+      "units": [
+        { "unit": "Northwind Consulting / Cloud practice", "type": "employee", "role": "Consultant" },
+        { "unit": "Payments", "type": "external", "role": "Cloud architect", "since": "2026-02" }
+      ],
+      "skills": [{ "topic": "Kubernetes", "level": 2 }]
+    }
+  ],
+  "relationships": [
+    { "between": ["Ana Ribeiro", "Tomás Silva"], "kind": "colleague", "feeling": 2, "notes": "Worked together for years" },
+    { "between": ["Ana Ribeiro", "Rui Costa"], "kind": "colleague", "feeling": 1 }
+  ]
+}

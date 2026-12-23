@@ -1,0 +1,9 @@
+/target
+node_modules
+/dist
+src-tauri/gen
+*.vault
+*.vault-journal
+.DS_Store
+dist-mock
+.scratch/

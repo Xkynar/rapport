@@ -1,0 +1,34 @@
+{
+  "name": "rapport",
+  "private": true,
+  "license": "MIT",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "tauri": "tauri",
+    "mock": "vite --config vite.mock.config.ts",
+    "build:mock": "vite build --config vite.mock.config.ts",
+    "e2e": "npm run build:mock && node e2e/photos.mjs && node e2e/org.mjs && node e2e/membership.mjs && node e2e/data.mjs && node e2e/roles.mjs && node e2e/personal.mjs && node e2e/ai.mjs && node e2e/landscape.mjs && node e2e/projects.mjs && node e2e/colleagues.mjs && node e2e/views.mjs && node e2e/pan.mjs && node e2e/layout.mjs && node e2e/highlight.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@tauri-apps/api": "^2.13.0",
+    "cytoscape": "^3.35.1",
+    "lucide-react": "^1.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.63.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

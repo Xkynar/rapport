@@ -1,0 +1,25 @@
+[package]
+name = "rapport"
+description = "Rapport: a local, encrypted work CRM"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "rapport_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+rapport-core.workspace = true
+base64 = "0.22"
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+interprocess = "2"
+dirs = "7"
+getrandom = "0.3"
+# Local system clipboard only (pasting a profile photo); no network.
+arboard = "3.7"

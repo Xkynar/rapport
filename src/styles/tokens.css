@@ -1,0 +1,148 @@
+/* Nocturne design tokens. See docs/DESIGN.md before adding or changing anything here.
+   Dark is the home theme; light is "Nocturne by day". */
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #130f1c;
+  --rail: #0e0b15;
+  --surface: #1d1729;
+  --surface-2: #261f35;
+  --surface-3: #30283f;
+  --border: #332a45;
+  --border-strong: #463b5c;
+  --text: #f1ecfa;
+  --text-muted: #a99fbf;
+  --text-faint: #6f6585;
+  --warm: #ffc46b;               /* you */
+  --warm-soft: rgba(255, 196, 107, 0.16);
+  --success: #3ddc97;
+  --warning: #ffc46b;
+  --danger: #ff5d6c;
+  --danger-soft: rgba(255, 93, 108, 0.14);
+
+  --c-person: #b9a6ff;
+  --c-company: #8e86a8;
+  --c-department: #5fb4e8;
+  --c-team: #4fd1c5;
+  --c-project: #ffc46b;
+  --c-product: #ff9f5a;
+  --c-topic: #ff7ab6;
+
+  --scale-p2: #3ddc97;
+  --scale-p1: #7fd8a6;
+  --scale-0: #7d7394;
+  --scale-n1: #ff9f5a;
+  --scale-n2: #ff5d6c;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-3: 0 24px 60px rgba(0, 0, 0, 0.6);
+  --backdrop: rgba(6, 4, 12, 0.6);
+  --glass: rgba(29, 23, 41, 0.86);
+  --dot: rgba(169, 159, 191, 0.16);
+
+  --accent: #ff7ab6;
+  --accent-hover: #ff94c4;
+  --accent-soft: rgba(255, 122, 182, 0.15);
+  --accent-on-soft: #ffc2dd;
+  --on-accent: #1a0e17;
+  --glow: rgba(255, 122, 182, 0.12);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f5fb;
+  --rail: #efebf6;
+  --surface: #ffffff;
+  --surface-2: #f2eff8;
+  --surface-3: #e8e3f1;
+  --border: #e3ddee;
+  --border-strong: #cdc4dc;
+  --text: #1d1729;
+  --text-muted: #675e7c;
+  --text-faint: #978ead;
+  --warm: #d98a0b;
+  --warm-soft: #fdf0dc;
+  --success: #1f9d63;
+  --warning: #c27c0e;
+  --danger: #d83a4a;
+  --danger-soft: #fdeaec;
+
+  --c-person: #6e56cf;
+  --c-company: #675e7c;
+  --c-department: #2f7fd9;
+  --c-team: #0f8f8c;
+  --c-project: #c27c0e;
+  --c-product: #e0621c;
+  --c-topic: #d6337f;
+
+  --scale-p2: #1f9d63;
+  --scale-p1: #4fb57d;
+  --scale-0: #9a91ae;
+  --scale-n1: #e8803a;
+  --scale-n2: #d83a4a;
+
+  --shadow-1: 0 1px 2px rgba(29, 23, 41, 0.06);
+  --shadow-2: 0 8px 24px rgba(29, 23, 41, 0.1);
+  --shadow-3: 0 24px 60px rgba(29, 23, 41, 0.22);
+  --backdrop: rgba(29, 23, 41, 0.4);
+  --glass: rgba(255, 255, 255, 0.9);
+  --dot: rgba(103, 94, 124, 0.18);
+
+  --accent: #d6337f;
+  --accent-hover: #c0246d;
+  --accent-soft: #fce7f1;
+  --accent-on-soft: #a3175a;
+  --on-accent: #ffffff;
+  --glow: rgba(214, 51, 127, 0.08);
+}
+
+/* Accent choices (Settings → Appearance). Pink is the default. */
+:root[data-accent="teal"] { --accent: #4fd1c5; --accent-hover: #72ddd3; --accent-soft: rgba(79, 209, 197, 0.15); --accent-on-soft: #a8eee7; --on-accent: #0b1f1d; --glow: rgba(79, 209, 197, 0.1); }
+:root[data-accent="lavender"] { --accent: #b9a6ff; --accent-hover: #cbbdff; --accent-soft: rgba(185, 166, 255, 0.16); --accent-on-soft: #ddd3ff; --on-accent: #17112b; --glow: rgba(185, 166, 255, 0.1); }
+:root[data-accent="sky"] { --accent: #7cc4ff; --accent-hover: #9dd3ff; --accent-soft: rgba(124, 196, 255, 0.15); --accent-on-soft: #c4e4ff; --on-accent: #0b1a2b; --glow: rgba(124, 196, 255, 0.1); }
+:root[data-accent="mint"] { --accent: #7fd8a6; --accent-hover: #9be3ba; --accent-soft: rgba(127, 216, 166, 0.15); --accent-on-soft: #c4f0d6; --on-accent: #0c2117; --glow: rgba(127, 216, 166, 0.1); }
+:root[data-theme="light"][data-accent="teal"] { --accent: #0f8f8c; --accent-hover: #0b7774; --accent-soft: #e2f5f4; --accent-on-soft: #0a6663; --on-accent: #fff; }
+:root[data-theme="light"][data-accent="lavender"] { --accent: #6e56cf; --accent-hover: #5b44b8; --accent-soft: #eeeafc; --accent-on-soft: #4c3a9e; --on-accent: #fff; }
+:root[data-theme="light"][data-accent="sky"] { --accent: #2f7fd9; --accent-hover: #2468b8; --accent-soft: #e5f0fc; --accent-on-soft: #1d5596; --on-accent: #fff; }
+:root[data-theme="light"][data-accent="mint"] { --accent: #1f9d63; --accent-hover: #188252; --accent-soft: #e2f5eb; --accent-on-soft: #146b43; --on-accent: #fff; }
+
+:root {
+  --font: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: "Space Grotesk Variable", "Inter Variable", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --fs-display: 30px; --lh-display: 34px;
+  --fs-h1: 22px; --lh-h1: 28px;
+  --fs-h2: 17px; --lh-h2: 24px;
+  --fs-h3: 14px; --lh-h3: 20px;
+  --fs-body: 14px; --lh-body: 21px;
+  --fs-sm: 13px; --lh-sm: 19px;
+  --fs-xs: 12px; --lh-xs: 16px;
+  --fs-2xs: 11px; --lh-2xs: 14px;
+
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 20px;
+  --sp-6: 24px; --sp-8: 32px; --sp-10: 40px; --sp-12: 48px;
+
+  --r-xs: 4px; --r-sm: 6px; --r-md: 10px; --r-lg: 14px; --r-full: 999px;
+
+  --control-h: 36px;
+  --row-h: 52px;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+
+  --rail-w: 64px;
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+}
+
+:root[data-density="compact"] {
+  --control-h: 30px;
+  --row-h: 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur: 0ms; }
+}
